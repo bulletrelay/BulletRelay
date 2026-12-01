@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "BulletRelay.Sample": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "BULLETRELAY_PHONE": "<your account number, digits only, no +>",
+        "BULLETRELAY_PASSWORD": "<your account password>",
+        "BULLETRELAY_PEER": "<contact number, digits only, no +>",
+        "BULLETRELAY_DEVICE_UUID": "<16 hex chars, generate once: [guid]::NewGuid().ToString('N').Substring(0,16)>",
+        "BULLETRELAY_PUBNUB_PUBLISH_KEY": "<pub-c-..., see docs/obtaining-keys.md>",
+        "BULLETRELAY_PUBNUB_SUBSCRIBE_KEY": "<sub-c-..., see docs/obtaining-keys.md>",
+        "BULLETRELAY_USER_AGENT": ""
+      }
+    }
+  }
+}

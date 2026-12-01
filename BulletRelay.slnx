@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BulletRelay.Messaging/BulletRelay.Messaging.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BulletRelay.Messaging.Tests/BulletRelay.Messaging.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/BulletRelay.Sample/BulletRelay.Sample.csproj" />
+  </Folder>
+</Solution>

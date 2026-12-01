@@ -1,0 +1,34 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+*.nupkg
+*.snupkg
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+# Test results
+[Tt]est[Rr]esult*/
+coverage*/
+
+# Logs
+*.log
+[Ll]ogs/
+
+# Local secrets - never commit
+.env
+.env.*
+!.env.example
+set-env.ps1
+*.local.json
+secrets/
+
+# Visual Studio launch profiles may contain credentials
+**/Properties/launchSettings.json

@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>BulletRelay.Messaging</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+
+    <PackageId>BulletRelay.Messaging</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>BulletRelay contributors</Authors>
+    <Description>Unofficial .NET client for the Bullitt Satellite Messenger service: receive and send messages (text and location) from desktop apps, servers and gateways. Not affiliated with or endorsed by Bullitt.</Description>
+    <PackageTags>satellite;messaging;gateway;pubnub</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pubnub" Version="8.3.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BulletRelay.Messaging.Tests" />
+  </ItemGroup>
+
+</Project>
