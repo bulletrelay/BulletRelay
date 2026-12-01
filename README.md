@@ -58,6 +58,25 @@ you run yourself:
 The library uses the service exactly like the official app does. Sender and recipient are charged
 as usual. It does not bypass subscriptions, message allowances or any other limit.
 
+## Compared to an SMS gateway
+
+The official app can also deliver some messages, such as check-ins, as an ordinary SMS to a phone
+number. A common workaround is to point that at a virtual number from an SMS provider (for example
+Twilio) and parse the text in a webhook; [Sat2APRS](https://github.com/na7q/Sat2APRS) does this to
+forward check-in positions to APRS.
+
+| | SMS gateway | BulletRelay |
+|---|---|---|
+| Cost on the receiving side | Virtual number plus a fee per SMS | Free account, internet only |
+| Direction | Receive only | Receive **and** send back to the field |
+| Location | Parsed out of the SMS text | Structured latitude/longitude fields |
+| Delivery and read receipts | No | Yes |
+| Server requirements | Public HTTPS endpoint for the webhook | Outgoing connection only, works behind NAT |
+| Official support | Uses a documented feature of the app | Unofficial, may break if the protocol changes |
+
+If you only need positions or check-ins, an SMS gateway is simple and officially supported. For
+two-way conversations, receipts or structured data, use BulletRelay.
+
 ## Status
 
 Early, experimental and reverse-engineered from observable client behaviour. The protocol may change
