@@ -3,18 +3,51 @@
 **English** | [Русский](README.ru.md)
 
 An unofficial .NET library for the **Bullitt Satellite Messenger** service. It lets your own software,
-such as a desktop app, a home server or a bot, receive and send messages on the same network that
-satellite-capable phones and devices use.
+such as a desktop app, a home server or a bot, exchange messages with people in the field who use an
+ordinary smartphone paired with a **Motorola Defy Satellite Link**.
 
 > **Not affiliated with, endorsed by or supported by Bullitt or RCD Bullitt Limited.**
 > "Bullitt" and related names are trademarks of their respective owners and are used here only to
 > describe what this library is compatible with.
 
+## How it works
+
+You do not need a satellite phone. The person in the field carries:
+
+- an **ordinary smartphone** (Android or iPhone) with the official Bullitt Satellite Messenger app, and
+- a **Motorola Defy Satellite Link**, a small device that connects to the phone over **Bluetooth**
+  and talks to the satellite.
+
+With an active **Bullitt subscription**, the phone sends and receives short messages through the
+Satellite Link when there is no mobile network or Wi-Fi. On the other side, the message is delivered
+over the internet to the recipient, and that is where BulletRelay comes in:
+
+```
+  In the field:  ordinary smartphone + official Bullitt app
+                          ▲
+                          │  Bluetooth
+                          ▼
+                 Motorola Defy Satellite Link
+                          ▲
+                          │  satellite
+                          ▼
+                 Bullitt servers
+                          ▲
+                          │  internet
+                          ▼
+  At home:       BulletRelay (your desktop app, bot or server)
+```
+
+Messages flow both ways: from the field to your software and back.
+
+The field side is charged against the sender's Bullitt subscription, exactly as with the official
+app. The receiving side only needs a free account and an internet connection.
+
 ## Why
 
-Today, a message sent from a satellite phone can only be read in the official mobile app, and
-every recipient has to install that app and register. BulletRelay makes the service interoperable
-with software you run yourself:
+Today, a message sent this way can only be read in the official mobile app, and every recipient
+has to install that app and register. BulletRelay makes the service interoperable with software
+you run yourself:
 
 - **Personal gateway.** Forward incoming satellite messages to your family chat, e-mail or a
   dashboard.
